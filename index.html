@@ -1,0 +1,967 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdulaziz Hkeem | Elite AI Engineer & Agentic Systems</title>
+  <meta name="description"
+    content="AI Engineer specializing in Autonomous Agents, RAG Systems, and Production-Grade LLM Pipelines." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="neuro-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">abdulaziz</a>
+      <div class="nav-links">
+        <a href="#work" data-en="Work" data-ar="الأعمال">الأعمال</a>
+        <a href="#expertise" data-en="Expertise" data-ar="الخبرات">الخبرات</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">تواصل</a>
+        <button class="lang-toggle-btn" aria-label="Toggle Language">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </button>
+        <button class="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-label" data-en="AI Engineer & Agentic Systems Architect"
+          data-ar="مهندس ذكاء اصطناعي ومعماري أنظمة ذاتية">مهندس ذكاء اصطناعي ومعماري أنظمة ذاتية</span>
+        <h1 data-en="I Engineer Autonomous AI Agents That Solve Complex Problems."
+          data-ar="أبني أنظمة ذكاء اصطناعي ذاتية التشغيل لحل المشاكل المعقدة.">أبني <span class="gradient-text">أنظمة
+            ذكاء اصطناعي ذاتية</span> لحل المشاكل المعقدة.</h1>
+        <p class="subtitle" style="margin-top: 24px;"
+          data-en="Moving beyond simple chatbots to deploy secure, retrieval-augmented (RAG) agentic workflows and production-grade LLM pipelines for FinTech and GovTech."
+          data-ar="تجاوزت بناء chatbots البسيطة لنشر أنظمة RAG آمنة وأنظمة LLM جاهزة للإنتاج في القطاع المالي والحكومي.">
+          تجاوزت بناء chatbots البسيطة لنشر أنظمة RAG آمنة وأنظمة LLM جاهزة للإنتاج في القطاع المالي والحكومي.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-primary" data-en="View Technical Work" data-ar="عرض الأعمال التقنية">عرض
+            الأعمال التقنية</a>
+          <a href="#contact" class="btn btn-secondary" data-en="Get in Touch" data-ar="تواصل معي">تواصل معي</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition -->
+  <section id="expertise">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="mono" data-en="01. The Real Value" data-ar="01. القيمة الحقيقية"><span class="accent-text">01.</span>
+          القيمة الحقيقية</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3 data-en="Operational Autonomy" data-ar="الاستقلالية التشغيلية">الاستقلالية التشغيلية</h3>
+          <p data-en="I design agentic workflows using LangGraph and Python that execute multi-step tasks independently—reducing human workload in critical sectors."
+            data-ar="أصمم أنظمة عمل ذاتية باستخدام LangGraph و Python تنفذ مهام متعددة الخطوات بشكل مستقل—مما يقلل العبء البشري في القطاعات الحرجة.">
+            أصمم أنظمة عمل ذاتية باستخدام LangGraph و Python تنفذ مهام متعددة الخطوات بشكل مستقل—مما يقلل العبء البشري
+            في القطاعات الحرجة.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 data-en="Production Reliability" data-ar="موثوقية الإنتاج">موثوقية الإنتاج</h3>
+          <p data-en="Prototypes are easy; production is hard. I implement robust evaluation pipelines, secure API integrations, and containerized deployments."
+            data-ar="النماذج الأولية سهلة؛ الإنتاج صعب. أنفذ خطوط تقييم قوية، تكامل APIs آمن، ونشر معبأ في حاويات.">
+            النماذج الأولية سهلة؛ الإنتاج صعب. أنفذ خطوط تقييم قوية، تكامل APIs آمن، ونشر معبأ في حاويات.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3 data-en="Data Intelligence" data-ar="ذكاء البيانات">ذكاء البيانات</h3>
+          <p data-en="I build ingestion pipelines that turn raw market data and unstructured documents into structured, queryable assets for RAG systems."
+            data-ar="أبني خطوط معالجة تحول بيانات السوق الخام والوثائق غير المنظمة إلى أصول منظمة قابلة للاستعلام لأنظمة RAG.">
+            أبني خطوط معالجة تحول بيانات السوق الخام والوثائق غير المنظمة إلى أصول منظمة قابلة للاستعلام لأنظمة RAG.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Actually Do -->
+  <section>
+    <div class="container">
+      <div class="split-layout">
+        <div>
+          <h2 data-en="No Buzzwords. Pure Engineering." data-ar="بدون كلمات رنانة. هندسة خالصة.">بدون كلمات
+            رنانة.<br>هندسة خالصة.</h2>
+          <p class="subtitle" data-en="I don't just prompt models. I build the infrastructure that makes them useful."
+            data-ar="لا أكتفي بكتابة prompts. أبني البنية التحتية التي تجعلها مفيدة.">لا أكتفي بكتابة prompts. أبني
+            البنية التحتية التي تجعلها مفيدة.</p>
+
+          <div class="what-i-do-list" style="margin-top: 40px;">
+            <div class="do-item">
+              <h3>Custom Orchestration</h3>
+              <p class="text-muted">Architecting layers that allow LLMs to securely query internal DBs and trigger
+                real-world actions.</p>
+            </div>
+            <div class="do-item">
+              <h3>Automated Pipelines</h3>
+              <p class="text-muted">Building Python systems that continuously ingest and validate high-frequency
+                structured data.</p>
+            </div>
+            <div class="do-item">
+              <h3>Full-Stack AI</h3>
+              <p class="text-muted">From Vector Search infrastructure to FastAPI backends and user-facing copilot
+                interfaces.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+            <span style="margin-left:8px; font-size:12px; color:#555">stack_check.py</span>
+          </div>
+          <div class="terminal-body mono">
+            <div id="terminal-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Work -->
+  <section id="work">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="mono" data-en="02. Featured Intelligence" data-ar="02. ذكاء مميز"><span
+            class="accent-text">02.</span> ذكاء مميز</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-visual">
+            <!-- Visual: Document Scan & Verify System -->
+            <svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Background Grid -->
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                </pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#grid)" />
+
+              <!-- Document Icon -->
+              <g transform="translate(100, 100)">
+                <rect x="0" y="0" width="60" height="80" rx="4" fill="#0f0f15" stroke="#7c3aed" stroke-width="2" />
+                <line x1="10" y1="20" x2="50" y2="20" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                <line x1="10" y1="35" x2="50" y2="35" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                <line x1="10" y1="50" x2="30" y2="50" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+
+                <!-- Scanning Beam -->
+                <rect x="-5" y="30" width="70" height="2" fill="#06b6d4" opacity="0.8">
+                  <animateTransform attributeName="transform" type="translate" from="0 0" to="0 40" dur="2s"
+                    repeatCount="indefinite" />
+                </rect>
+              </g>
+
+              <!-- Connection Line -->
+              <path d="M170 140 L220 140" stroke="#4b5563" stroke-width="2" stroke-dasharray="4 4" />
+
+              <!-- Process Node -->
+              <g transform="translate(230, 110)">
+                <circle cx="30" cy="30" r="28" fill="#0f0f15" stroke="#06b6d4" stroke-width="2" />
+                <text x="30" y="35" text-anchor="middle" fill="white" font-family="monospace" font-size="10">RAG</text>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="mono" style="color:var(--accent-primary);">GovTech</div>
+              <div class="icon-arrow">↗</div>
+            </div>
+            <h3>Absher Smart Support Copilot</h3>
+            <p>
+              An autonomous agent capable of OCR document scanning, secure identity verification, and multi-turn
+              reasoning
+              to automate complex government service queries.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">RAG Architecture</span>
+              <span class="tech-tag">OCR</span>
+              <span class="tech-tag">Secure APIs</span>
+              <span class="tech-tag">Agentic Orchestration</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-visual">
+            <!-- Visual: Advanced Financial Charts Analysis -->
+            <svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="rgba(124, 58, 237, 0.6)" />
+                  <stop offset="50%" stop-color="rgba(6, 182, 212, 0.4)" />
+                  <stop offset="100%" stop-color="rgba(6, 182, 212, 0)" />
+                </linearGradient>
+                <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="rgba(124, 58, 237, 0.05)" />
+                  <stop offset="100%" stop-color="rgba(6, 182, 212, 0.05)" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="3" result="coloredBlur" />
+                  <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Background -->
+              <rect width="400" height="300" fill="url(#bgGradient)" />
+
+              <!-- Chart Container -->
+              <g transform="translate(40, 40)">
+                <!-- Grid -->
+                <line x1="0" y1="180" x2="320" y2="180" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                <line x1="0" y1="135" x2="320" y2="135" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                <line x1="0" y1="90" x2="320" y2="90" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                <line x1="0" y1="45" x2="320" y2="45" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+                <!-- Candlestick Chart -->
+                <g opacity="0.7">
+                  <!-- Candle 1 -->
+                  <line x1="40" y1="120" x2="40" y2="90" stroke="#10b981" stroke-width="1.5" />
+                  <rect x="35" y="100" width="10" height="20" fill="#10b981" opacity="0.8" />
+
+                  <!-- Candle 2 -->
+                  <line x1="80" y1="110" x2="80" y2="70" stroke="#10b981" stroke-width="1.5" />
+                  <rect x="75" y="80" width="10" height="30" fill="#10b981" opacity="0.8" />
+
+                  <!-- Candle 3 -->
+                  <line x1="120" y1="85" x2="120" y2="115" stroke="#dc2626" stroke-width="1.5" />
+                  <rect x="115" y="85" width="10" height="20" fill="#dc2626" opacity="0.8" />
+
+                  <!-- Candle 4 -->
+                  <line x1="160" y1="75" x2="160" y2="50" stroke="#10b981" stroke-width="1.5" />
+                  <rect x="155" y="60" width="10" height="15" fill="#10b981" opacity="0.8" />
+
+                  <!-- Candle 5 -->
+                  <line x1="200" y1="65" x2="200" y2="95" stroke="#dc2626" stroke-width="1.5" />
+                  <rect x="195" y="65" width="10" height="20" fill="#dc2626" opacity="0.8" />
+                </g>
+
+                <!-- Main Trend Line with Glow -->
+                <polyline points="20,140 60,125 100,155 140,100 180,105 220,45 260,65 300,25" fill="none"
+                  stroke="#06b6d4" stroke-width="3" filter="url(#glow)">
+                  <animate attributeName="stroke-dasharray" values="0,1000;1000,0" dur="3s" repeatCount="indefinite" />
+                </polyline>
+
+                <!-- Area Fill -->
+                <polygon points="20,180 20,140 60,125 100,155 140,100 180,105 220,45 260,65 300,25 300,180"
+                  fill="url(#chartGradient)" opacity="0.4" />
+
+                <!-- Signal Points -->
+                <circle cx="220" cy="45" r="5" fill="#7c3aed" filter="url(#glow)">
+                  <animate attributeName="r" values="5;9;5" dur="2s" repeatCount="indefinite" />
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="140" cy="100" r="4" fill="#06b6d4" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite" />
+                </circle>
+
+                <!-- Stats Boxes -->
+                <g transform="translate(230, 100)">
+                  <rect width="70" height="35" rx="4" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1" />
+                  <text x="35" y="15" text-anchor="middle" fill="#10b981" font-size="9"
+                    font-weight="bold">BULLISH</text>
+                  <text x="35" y="27" text-anchor="middle" fill="#10b981" font-size="11"
+                    font-weight="bold">+12.5%</text>
+                </g>
+              </g>
+
+              <!-- AI Analysis Indicator -->
+              <g transform="translate(15, 20)">
+                <rect width="90" height="45" rx="6" fill="rgba(15,15,21,0.9)" stroke="rgba(124,58,237,0.4)"
+                  stroke-width="1.5" />
+                <text x="10" y="18" fill="#7c3aed" font-size="10" font-weight="bold">AI ANALYSIS</text>
+                <text x="10" y="32" fill="#06b6d4" font-size="8">Real-time Signals</text>
+                <circle cx="75" cy="25" r="3" fill="#10b981">
+                  <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+                </circle>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="mono" style="color:var(--accent-secondary);">FinTech</div>
+              <div class="icon-arrow">↗</div>
+            </div>
+            <h3>Financial Market Intelligence Platform</h3>
+            <p>
+              A real-time analytics engine that ingests raw market signals and generates structured investment insights
+              automatically, handling high-frequency time-series data.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Data Integration</span>
+              <span class="tech-tag">Feature Extraction</span>
+              <span class="tech-tag">Python ETL</span>
+              <span class="tech-tag">Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Legal Assistant -->
+        <div class="project-card">
+          <div class="project-visual">
+            <!-- Visual: Legal AI with scales and neural network -->
+            <svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="legalGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                </pattern>
+                <linearGradient id="scaleGradient" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#7c3aed" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#legalGrid)" />
+
+              <!-- Justice Scales -->
+              <g transform="translate(150, 80)">
+                <!-- Base -->
+                <line x1="50" y1="140" x2="50" y2="40" stroke="url(#scaleGradient)" stroke-width="3" />
+                <circle cx="50" cy="40" r="8" fill="#7c3aed" />
+
+                <!-- Beam -->
+                <line x1="10" y1="60" x2="90" y2="60" stroke="#06b6d4" stroke-width="2">
+                  <animateTransform attributeName="transform" type="rotate" values="0 50 60; -3 50 60; 3 50 60; 0 50 60"
+                    dur="4s" repeatCount="indefinite" />
+                </line>
+
+                <!-- Left Scale -->
+                <g>
+                  <line x1="10" y1="60" x2="10" y2="80" stroke="#06b6d4" stroke-width="2" />
+                  <rect x="0" y="80" width="20" height="15" rx="2" fill="none" stroke="#7c3aed" stroke-width="2" />
+                </g>
+
+                <!-- Right Scale -->
+                <g>
+                  <line x1="90" y1="60" x2="90" y2="80" stroke="#06b6d4" stroke-width="2" />
+                  <rect x="80" y="80" width="20" height="15" rx="2" fill="none" stroke="#7c3aed" stroke-width="2" />
+                </g>
+              </g>
+
+              <!-- Neural Network Nodes -->
+              <g opacity="0.6">
+                <circle cx="80" cy="120" r="4" fill="#7c3aed">
+                  <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="120" cy="180" r="4" fill="#06b6d4">
+                  <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="280" cy="120" r="4" fill="#7c3aed">
+                  <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="320" cy="180" r="4" fill="#06b6d4">
+                  <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+                </circle>
+
+                <!-- Connecting Lines -->
+                <line x1="80" y1="120" x2="200" y2="60" stroke="rgba(124,58,237,0.3)" stroke-width="1" />
+                <line x1="120" y1="180" x2="200" y2="60" stroke="rgba(6,182,212,0.3)" stroke-width="1" />
+                <line x1="280" y1="120" x2="200" y2="60" stroke="rgba(124,58,237,0.3)" stroke-width="1" />
+                <line x1="320" y1="180" x2="200" y2="60" stroke="rgba(6,182,212,0.3)" stroke-width="1" />
+              </g>
+
+              <!-- Document Icons -->
+              <g transform="translate(30, 200)" opacity="0.7">
+                <rect width="30" height="40" rx="2" fill="none" stroke="#7c3aed" stroke-width="1.5" />
+                <line x1="8" y1="12" x2="22" y2="12" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                <line x1="8" y1="20" x2="22" y2="20" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+              </g>
+              <g transform="translate(340, 200)" opacity="0.7">
+                <rect width="30" height="40" rx="2" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+                <line x1="8" y1="12" x2="22" y2="12" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                <line x1="8" y1="20" x2="22" y2="20" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+              </g>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="mono" style="color:var(--accent-primary);">Legal Tech</div>
+              <div class="icon-arrow">↗</div>
+            </div>
+            <h3>AI Legal Assistant</h3>
+            <p>
+              نظام ذكاء اصطناعي متقدم يساعد المحامين في تحليل الوثائق القانونية والبحث في السوابق القضائية باستخدام RAG
+              و LLMs، مع معالجة متقدمة للنصوص العربية والإنجليزية.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">GPT-4</span>
+              <span class="tech-tag">Legal NLP</span>
+              <span class="tech-tag">Document Analysis</span>
+              <span class="tech-tag">Arabic NLP</span>
+              <span class="tech-tag">RAG</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Missile Detection System -->
+        <div class="project-card">
+          <div class="project-visual">
+            <!-- Visual: Radar with missile detection -->
+            <svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(6,182,212,0.4)" />
+                  <stop offset="100%" stop-color="rgba(6,182,212,0)" />
+                </radialGradient>
+              </defs>
+
+              <!-- Radar Background -->
+              <circle cx="200" cy="150" r="120" fill="url(#radarGlow)" />
+              <circle cx="200" cy="150" r="100" fill="none" stroke="rgba(6,182,212,0.3)" stroke-width="1" />
+              <circle cx="200" cy="150" r="70" fill="none" stroke="rgba(6,182,212,0.2)" stroke-width="1" />
+              <circle cx="200" cy="150" r="40" fill="none" stroke="rgba(6,182,212,0.2)" stroke-width="1" />
+
+              <!-- Grid Lines -->
+              <line x1="200" y1="30" x2="200" y2="270" stroke="rgba(6,182,212,0.2)" stroke-width="1" />
+              <line x1="80" y1="150" x2="320" y2="150" stroke="rgba(6,182,212,0.2)" stroke-width="1" />
+
+              <!-- Rotating Radar Sweep -->
+              <g>
+                <path d="M 200 150 L 200 50 A 100 100 0 0 1 270 90 Z" fill="rgba(6,182,212,0.15)">
+                  <animateTransform attributeName="transform" type="rotate" from="0 200 150" to="360 200 150" dur="4s"
+                    repeatCount="indefinite" />
+                </path>
+              </g>
+
+              <!-- Missile Icons -->
+              <g transform="translate(140, 90)">
+                <path d="M 5 0 L 0 20 L 5 18 L 10 20 Z" fill="#dc2626" stroke="#ef4444" stroke-width="1">
+                  <animate attributeName="opacity" values="1;0.5;1" dur="1.5s" repeatCount="indefinite" />
+                </path>
+                <!-- Label: FAKE -->
+                <rect x="-10" y="-15" width="30" height="12" rx="2" fill="rgba(220,38,38,0.2)" stroke="#dc2626"
+                  stroke-width="1" />
+                <text x="5" y="-6" text-anchor="middle" fill="#dc2626" font-size="8" font-weight="bold">FAKE</text>
+              </g>
+
+              <g transform="translate(240, 120)">
+                <path d="M 5 0 L 0 20 L 5 18 L 10 20 Z" fill="#10b981" stroke="#34d399" stroke-width="1">
+                  <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite" />
+                </path>
+                <!-- Label: REAL -->
+                <rect x="-10" y="-15" width="30" height="12" rx="2" fill="rgba(16,185,129,0.2)" stroke="#10b981"
+                  stroke-width="1" />
+                <text x="5" y="-6" text-anchor="middle" fill="#10b981" font-size="8" font-weight="bold">REAL</text>
+              </g>
+
+              <g transform="translate(180, 200)">
+                <path d="M 5 0 L 0 20 L 5 18 L 10 20 Z" fill="#10b981" stroke="#34d399" stroke-width="1">
+                  <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" />
+                </path>
+                <!-- Label: REAL -->
+                <rect x="-10" y="-15" width="30" height="12" rx="2" fill="rgba(16,185,129,0.2)" stroke="#10b981"
+                  stroke-width="1" />
+                <text x="5" y="-6" text-anchor="middle" fill="#10b981" font-size="8" font-weight="bold">REAL</text>
+              </g>
+
+              <!-- Center Dot -->
+              <circle cx="200" cy="150" r="5" fill="#7c3aed">
+                <animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite" />
+              </circle>
+
+              <!-- Stats Display -->
+              <g transform="translate(20, 20)">
+                <rect width="100" height="50" rx="4" fill="rgba(15,15,21,0.9)" stroke="rgba(6,182,212,0.3)"
+                  stroke-width="1" />
+                <text x="10" y="20" fill="#06b6d4" font-size="10" font-family="monospace">ACCURACY</text>
+                <text x="10" y="38" fill="#10b981" font-size="16" font-family="monospace"
+                  font-weight="bold">96.5%</text>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="mono" style="color:var(--accent-secondary);">Defense Tech</div>
+              <div class="icon-arrow">↗</div>
+            </div>
+            <h3>Missile Detection Classifier</h3>
+            <p>
+              نموذج تعلم عميق لتصنيف الصواريخ والكشف عما إذا كانت حقيقية أم مزيفة باستخدام Computer Vision و CNN مع دقة
+              تزيد عن 96%، معتمداً على تحليل الصور والبيانات الحركية.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Deep Learning</span>
+              <span class="tech-tag">CNN</span>
+              <span class="tech-tag">Computer Vision</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">Classification</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <div class="container">
+      <h2 class="mono" style="text-align:center; margin-bottom:60px;" data-en="Technical Arsenal"
+        data-ar="الترسانة التقنية">الترسانة التقنية</h2>
+      <div class="skills-container">
+        <!-- Category: AI Agents -->
+        <div class="skills-category-title">Agentic AI & LLMs</div>
+        <div class="skills-grid">
+          <!-- Python -->
+          <div class="skill-card">
+            <div class="skill-icon" style="color: #3776AB;">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+                <path
+                  d="M16 2.5c-7.18 0-13 5.82-13 13s5.82 13 13 13 13-5.82 13-13-5.82-13-13-13zm-2.45 19.75c-.22.1-.46-.05-.46-.29v-2.53c0-.37-.13-.62-.27-.75 1.84-.2 3.77-.9 3.77-4.07 0-.9-.32-1.63-.85-2.21.08-.2.37-1.02-.08-2.13 0 0-.69-.22-2.27.85-.66-.18-1.37-.27-2.07-.27s-1.41.09-2.07.27c-1.58-1.07-2.27-.85-2.27-.85-.45 1.11-.17 1.93-.08 2.13-.53.58-.85 1.31-.85 2.21 0 3.16 1.93 3.86 3.76 4.07-.24.21-.45.58-.53 1.13-.47.21-1.68.58-2.42-.69 0 0-.44-.8-1.27-.85 0 0-.81-.01-.06.5 0 0 .54.25.91 1.2 0 0 .48 1.6 2.78 1.09v1.71c0 .24-.24.39-.46.29z" />
+              </svg>
+            </div>
+            <div class="skill-name">Python</div>
+          </div>
+
+          <!-- LangChain -->
+          <div class="skill-card">
+            <div class="skill-icon" style="color: #00D1B2;">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <div class="skill-name">LangChain</div>
+          </div>
+
+          <!-- RAG / OpenAI -->
+          <div class="skill-card">
+            <div class="skill-icon" style="color: #10A37F;">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+            </div>
+            <div class="skill-name">RAG Systems</div>
+          </div>
+
+          <!-- Production -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <div class="skill-name">System Arch</div>
+          </div>
+        </div>
+
+        <!-- Category: Backend & Data -->
+        <div class="skills-category-title">Backend & Data Engineering</div>
+        <div class="skills-grid">
+          <!-- FastAPI -->
+          <div class="skill-card">
+            <div class="skill-icon" style="color: #009688;">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <div class="skill-name">FastAPI</div>
+          </div>
+
+          <!-- Docker -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                <line x1="6" y1="10" x2="6.01" y2="10"></line>
+                <line x1="10" y1="6" x2="10.01" y2="6"></line>
+                <line x1="10" y1="10" x2="10.01" y2="10"></line>
+                <line x1="14" y1="6" x2="14.01" y2="6"></line>
+                <line x1="14" y1="10" x2="14.01" y2="10"></line>
+                <line x1="18" y1="6" x2="18.01" y2="6"></line>
+                <line x1="18" y1="10" x2="18.01" y2="10"></line>
+              </svg>
+            </div>
+            <div class="skill-name">Docker</div>
+          </div>
+
+          <!-- SQL -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s 9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <div class="skill-name">PostgreSQL</div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M16.5 15.5c0-1.5 1-2.5 2.5-2.5s2.5 1 2.5 2.5-1 2.5-2.5 2.5-2.5-1-2.5-2.5zM7.5 15.5c0-1.5 1-2.5 2.5-2.5s2.5 1 2.5 2.5-1 2.5-2.5 2.5-2.5-1-2.5-2.5z" />
+                <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0z" />
+              </svg>
+            </div>
+            <div class="skill-name">JavaScript</div>
+          </div>
+
+          <!-- Git -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <circle cx="12" cy="4" r="1"></circle>
+                <circle cx="20" cy="12" r="1"></circle>
+                <line x1="12" y1="7" x2="12" y2="9"></line>
+                <line x1="15" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </div>
+            <div class="skill-name">Git</div>
+          </div>
+        </div>
+
+        <!-- Category: Machine Learning & Computer Vision -->
+        <div class="skills-category-title">Machine Learning & Computer Vision</div>
+        <div class="skills-grid">
+          <!-- TensorFlow -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.2l7.5 3.75v7.5L12 19.2l-7.5-3.75v-7.5L12 4.2z" />
+              </svg>
+            </div>
+            <div class="skill-name">TensorFlow</div>
+          </div>
+
+          <!-- PyTorch -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="9" r="4" />
+                <path d="M12 2v5M12 13v9M8 9l3 3M16 9l-3 3" />
+              </svg>
+            </div>
+            <div class="skill-name">PyTorch</div>
+          </div>
+
+          <!-- OpenCV -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <circle cx="9" cy="9" r="2"></circle>
+                <path d="M21 15l-5-5L5 21"></path>
+              </svg>
+            </div>
+            <div class="skill-name">OpenCV</div>
+          </div>
+
+          <!-- Scikit-learn -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="6" height="6"></rect>
+                <rect x="14" y="4" width="6" height="6"></rect>
+                <rect x="4" y="14" width="6" height="6"></rect>
+                <rect x="14" y="14" width="6" height="6"></rect>
+              </svg>
+            </div>
+            <div class="skill-name">Scikit-learn</div>
+          </div>
+
+          <!-- Hugging Face -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="9" r="2"></circle>
+                <circle cx="15" cy="9" r="2"></circle>
+                <path d="M8 15c1 1 3 1 4 0s3-1 4 0"></path>
+              </svg>
+            </div>
+            <div class="skill-name">Hugging Face</div>
+          </div>
+
+          <!-- Keras -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <div class="skill-name">Keras</div>
+          </div>
+        </div>
+
+        <!-- Category: Data Science & Analytics -->
+        <div class="skills-category-title">Data Science & Analytics</div>
+        <div class="skills-grid">
+          <!-- Pandas -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+              </svg>
+            </div>
+            <div class="skill-name">Pandas</div>
+          </div>
+
+          <!-- NumPy -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3l7 7M3 21l7-7M21 3l-7 7M21 21l-7-7"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <div class="skill-name">NumPy</div>
+          </div>
+
+          <!-- Matplotlib -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="3 17 9 11 13 15 21 7"></polyline>
+                <polyline points="14 7 21 7 21 14"></polyline>
+              </svg>
+            </div>
+            <div class="skill-name">Matplotlib</div>
+          </div>
+
+          <!-- Jupyter -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="5" r="2"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="19" r="2"></circle>
+              </svg>
+            </div>
+            <div class="skill-name">Jupyter</div>
+          </div>
+
+          <!-- AWS -->
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z">
+                </path>
+              </svg>
+            </div>
+            <div class="skill-name">AWS/OCI</div>
+          </div>
+        </div>
+      </div>
+      <!-- Certifications -->
+      <div style="margin-top: 80px; text-align: center; border-top: 1px solid var(--border-light); padding-top: 40px;">
+        <p class="mono" style="color: var(--text-dim); margin-bottom: 24px; font-size: 0.9rem;">CERTIFIED EXPERTISE</p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <div
+            style="background: rgba(124,58,237,0.1); border: 1px solid var(--border-hover); padding: 10px 20px; border-radius: 50px; display: flex; align-items: center; gap: 10px;">
+            <span style="color: #fff;">Oracle Cloud Infrastructure 2025</span>
+            <span style="color: var(--accent-secondary); font-size: 0.8em;">Certified Professional</span>
+          </div>
+          <div
+            style="background: rgba(255,255,255,0.05); border: 1px solid var(--border-light); padding: 10px 20px; border-radius: 50px; display: flex; align-items: center; gap: 10px;">
+            <span style="color: #fff;">MIT Computed Thinking</span>
+            <span style="color: var(--text-muted); font-size: 0.8em;">XProfessional</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="mono" style="margin-bottom: 40px;" data-en="03. The Journey" data-ar="03. الرحلة"><span
+            class="accent-text">03.</span> الرحلة</h2>
+      </div>
+
+      <div class="timeline-grid" style="display: grid; gap: 30px;">
+        <!-- Item 1 -->
+        <div class="timeline-item"
+          style="border-left: 2px solid var(--border-light); padding-left: 30px; position: relative;">
+          <div
+            style="position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-primary);">
+          </div>
+          <div class="mono" style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 8px;">2026</div>
+          <h3 style="margin-bottom: 5px;">Agentic AI Specialist</h3>
+          <h4 style="font-weight: 500; color: var(--text-muted); margin-bottom: 12px;">Tuwaiq Academy</h4>
+          <p style="color: var(--text-dim); font-size: 0.95rem;">Focusing on designing autonomous agents with advanced
+            tool usage and multi-step task execution capabilities.</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item"
+          style="border-left: 2px solid var(--border-light); padding-left: 30px; position: relative;">
+          <div
+            style="position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--border-hover);">
+          </div>
+          <div class="mono" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 8px;">2025</div>
+          <h3 style="margin-bottom: 5px;">Data Science Intern (AI Systems)</h3>
+          <h4 style="font-weight: 500; color: var(--text-muted); margin-bottom: 12px;">Beam Data</h4>
+          <p style="color: var(--text-dim); font-size: 0.95rem;">Built scalable data ingestion pipelines using
+            Python/SQL and supported ML backend integration for production analytics.</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item"
+          style="border-left: 2px solid var(--border-light); padding-left: 30px; position: relative;">
+          <div
+            style="position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--border-hover);">
+          </div>
+          <div class="mono" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 8px;">2025</div>
+          <h3 style="margin-bottom: 5px;">Generative AI & LLM Trainee</h3>
+          <h4 style="font-weight: 500; color: var(--text-muted); margin-bottom: 12px;">Saudi Digital Academy</h4>
+          <p style="color: var(--text-dim); font-size: 0.95rem;">Top-performing trainee. Deployed end-to-end LLM systems
+            for retrieval and production use.</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item"
+          style="border-left: 2px solid var(--border-light); padding-left: 30px; position: relative;">
+          <div
+            style="position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--border-hover);">
+          </div>
+          <div class="mono" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 8px;">2025</div>
+          <h3 style="margin-bottom: 5px;">B.Sc. Computer Science</h3>
+          <h4 style="font-weight: 500; color: var(--text-muted); margin-bottom: 12px;">Taibah University</h4>
+          <p style="color: var(--text-dim); font-size: 0.95rem;">Strong foundation in computer science and applied
+            software systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <h2 data-en="Let's Build Something Intelligent." data-ar="لنبني شيئاً ذكياً.">لنبني شيئاً ذكياً.</h2>
+      <p class="subtitle" style="margin: 20px auto;"
+        data-en="Open for opportunities in Generative AI and Agentic Systems."
+        data-ar="مفتوح للفرص في الذكاء الاصطناعي التوليدي والأنظمة الذاتية.">مفتوح للفرص في الذكاء الاصطناعي التوليدي
+        والأنظمة الذاتية.</p>
+
+      <div class="social-links" style="margin-top: 40px;">
+        <!-- Email -->
+        <a href="mailto:abdulazizhkeem9@gmail.com" class="social-icon" aria-label="Email">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z" />
+          </svg>
+        </a>
+        <!-- GitHub -->
+        <a href="https://github.com/azowz" target="_blank" class="social-icon" aria-label="GitHub">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.48.99.11-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.23-3.25-.12-.3-.53-1.55.12-3.22 0 0 1.01-.32 3.3 1.24a11.47 11.47 0 0 1 6 0c2.3-1.56 3.3-1.24 3.3-1.24.65 1.67.24 2.92.12 3.22.76.85 1.23 1.93 1.23 3.25 0 4.63-2.8 5.64-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z" />
+          </svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/abdulaziz-hkeem-651b83249/" target="_blank" class="social-icon"
+          aria-label="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 5 2.12 5 3.5zM.5 8h4V24h-4V8zM8 8h3.8v2.2h.1c.5-1 1.7-2.2 3.6-2.2C20 8 21 11 21 14.9V24h-4v-8c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1V24H8V8z" />
+          </svg>
+        </a>
+        <!-- HackerRank -->
+        <a href="https://www.hackerrank.com/" target="_blank" class="social-icon" aria-label="HackerRank">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm4.5 17.5h-2l-1.5-2-1.5 2h-2l2.5-3.5-2.5-3.5h2l1.5 2 1.5-2h2l-2.5 3.5 2.5 3.5z" />
+          </svg>
+        </a>
+        <!-- Kaggle -->
+        <a href="https://www.kaggle.com/" target="_blank" class="social-icon" aria-label="Kaggle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358" />
+          </svg>
+        </a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/" target="_blank" class="social-icon" aria-label="Facebook">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+          </svg>
+        </a>
+      </div>
+
+      <div style="font-size:0.8rem; opacity:0.6; margin-top:20px;">
+        © <span id="year"></span> Abdulaziz Hkeem.
+      </div>
+      <div style="font-size:0.8rem; opacity:0.4; margin-top:10px;">
+        <a href="resume.pdf" style="color:inherit; text-decoration:underline;">Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
